@@ -187,14 +187,14 @@
       ]
     },
     {
-      "id": "sec-1796765780840",
-      "title": "Session 3",
+      "id": "sec-session-(-1)",
+      "title": "Session -1",
       "color": "#660000",
       "expanded": true,
       "subsections": [
         {
           "id": "sub-1796765780840",
-          "title": "Briefings",
+          "title": "Lore",
           "expanded": true,
           "pages": [
             {
@@ -218,8 +218,8 @@
       ]
     },
     {
-      "id": "sec-1796765803878",
-      "title": "Session 4",
+      "id": "sec-session-2",
+      "title": "Session 2",
       "color": "#b91c1c",
       "expanded": true,
       "subsections": [
