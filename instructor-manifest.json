@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "ENGR 000 — Made Up Engineering Course",
-  "exportedAt": "2026-12-06T20:59:47.717Z",
+  "exportedAt": "2026-12-08T21:36:55.032Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -146,9 +146,9 @@
             {
               "id": "page-w1-update",
               "title": "Update",
-              "published": false,
+              "published": true,
               "format": "16:9",
-              "updatedAt": 1796590772714,
+              "updatedAt": 1796590846066,
               "slides": [
                 {
                   "id": "page-w1-update-s1",
@@ -176,6 +176,68 @@
                 {
                   "id": "page-w1-tasks1-s1",
                   "format": "a4",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1796765780840",
+      "title": "Session 3",
+      "color": "#660000",
+      "expanded": true,
+      "subsections": [
+        {
+          "id": "sub-1796765780840",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-1796765780840",
+              "title": "Main",
+              "published": false,
+              "format": "16:9",
+              "updatedAt": 1796765807710,
+              "slides": [
+                {
+                  "id": "page-1796765780840-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1796765803878",
+      "title": "Session 4",
+      "color": "#b91c1c",
+      "expanded": true,
+      "subsections": [
+        {
+          "id": "sub-1796765803878",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-1796765803878",
+              "title": "Main",
+              "published": false,
+              "format": "16:9",
+              "updatedAt": 1796765806500,
+              "slides": [
+                {
+                  "id": "page-1796765803878-s1",
+                  "format": "16:9",
                   "grid": "dots",
                   "cards": [],
                   "strokes": []
