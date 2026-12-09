@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-09T07:53:03.987Z",
+  "exportedAt": "2026-12-09T08:01:38.318Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -658,9 +658,9 @@
                     {
                       "id": "card-1796801784623",
                       "type": "markdown",
-                      "title": "Notes",
-                      "x": 64,
-                      "y": 64,
+                      "title": "Irminsul (World Tree)",
+                      "x": 56,
+                      "y": 29,
                       "w": 669,
                       "h": 194,
                       "content": "# Irminsul (World Tree)\nAnarchist Activist Group. \nActive throughout all known space.\n\n3 Pilots affiliated with them have been given an S-Class Run on Sight order.\n\n",
@@ -670,8 +670,8 @@
                       "id": "card-1796801906123",
                       "type": "markdown",
                       "title": "Notes",
-                      "x": 67,
-                      "y": 271,
+                      "x": 58,
+                      "y": 233,
                       "w": 673,
                       "h": 368,
                       "content": "# Callsign: Auburn Streak:\n### SS+ Class Pilot\n### Name: Kamui Vanthoor\n### Vital Frame: Row Reduction\n### Available Intel: \n### Expert in both close range and extended range engagements. \n### Row Reduction is a mid weight frame by displacement. \n### Combat limits are unknown.\n### Do NOT Engage. \n\n### ~SS rank is given by the complete catastrophic loss of a 3-ship S Class sortie to Row Reduction Alone~",
@@ -681,10 +681,10 @@
                       "id": "card-1796802373496",
                       "type": "markdown",
                       "title": "Notes",
-                      "x": 69,
-                      "y": 667,
-                      "w": 666,
-                      "h": 276,
+                      "x": 63,
+                      "y": 619,
+                      "w": 648,
+                      "h": 280,
                       "content": "# Callsign: Blue Diver\n### S+ Class Pilot\n### Name: Unknown\n### Vital Frame: Friendly Shark\n\n### Available Intel: \n### Friendly Shark and it's pilot Blue Diver were given their ranking of S+ due to a solo destruction of the Foundation Navy's 4th fleet, 2nd flotilla. This included a 10-ship flight of B++ class Vital Frames.",
                       "zIndex": 3
                     }
@@ -695,7 +695,19 @@
                   "id": "page-1796801733941-s1796802337317",
                   "format": "a4",
                   "grid": "dots",
-                  "cards": [],
+                  "cards": [
+                    {
+                      "id": "card-1796803236118",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 603,
+                      "h": 80,
+                      "content": "# Irminsul (Cont)\n",
+                      "zIndex": 1
+                    }
+                  ],
                   "strokes": []
                 }
               ]
@@ -886,9 +898,9 @@
             {
               "id": "page-1796799899664",
               "title": "Threat Assement Zero",
-              "published": true,
+              "published": false,
               "format": "16:9",
-              "updatedAt": 1796799899664,
+              "updatedAt": 1796802790295,
               "slides": [
                 {
                   "id": "page-1796799899664-s1",
