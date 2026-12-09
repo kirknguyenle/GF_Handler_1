@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-09T06:29:26.568Z",
+  "exportedAt": "2026-12-09T06:36:30.210Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -252,12 +252,12 @@
               "id": "page-w1-main",
               "title": "Main",
               "published": true,
-              "format": "16:9",
+              "format": "a4",
               "updatedAt": 1796091990725,
               "slides": [
                 {
                   "id": "page-w1-main-s1",
-                  "format": "16:9",
+                  "format": "a4",
                   "grid": "dots",
                   "cards": [
                     {
@@ -266,25 +266,10 @@
                       "title": "Lecture 1",
                       "x": 34,
                       "y": 52,
-                      "w": 534,
-                      "h": 211,
-                      "content": "# Test\n",
+                      "w": 737,
+                      "h": 290,
+                      "content": "# Outer Ring Entry\n\n1. Enter the Solaris Icarus System through the Round Table Runway\n2. Establish contact with SOLINT Asset SWAC EyeFinder\n3. Put FSV Caged Bird into stealth Orbit\n4. No witnesses\n\n##### **Do if needed:**\nTake the Hounds out of cryo.\n",
                       "zIndex": 1
-                    },
-                    {
-                      "id": "card-1796092022956",
-                      "type": "code",
-                      "title": "Code Block",
-                      "language": "Python",
-                      "x": 653,
-                      "y": 62,
-                      "w": 551,
-                      "h": 528,
-                      "code": "import numpy as np\nimport matplotlib.pyplot as plt\n\nt = np.linspace(0, 10, 400)\nzeta, wn = 0.15, 2 * np.pi\ny = np.exp(-zeta * wn * t) * np.cos(wn * np.sqrt(1 - zeta**2) * t)\n\nplt.figure(figsize=(5.5, 2.6), dpi=130)\nplt.plot(t, y, color='#800000', lw=2, label='Response x(t)')\nplt.plot(t, np.exp(-zeta * wn * t), '--', color='#64748b', lw=1, label='Envelope')\nplt.grid(True, alpha=0.35)\nplt.xlabel('Time (s)'); plt.ylabel('Amplitude')\nplt.title('Underdamped Harmonic Response')\nplt.legend(loc='upper right')\nplt.tight_layout()\nplt.show()",
-                      "dataFiles": [],
-                      "outputImage": null,
-                      "outputText": null,
-                      "zIndex": 2
                     }
                   ],
                   "strokes": []
