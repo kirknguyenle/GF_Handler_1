@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-09T20:17:43.328Z",
+  "exportedAt": "2026-12-09T20:50:41.273Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -578,9 +578,9 @@
             {
               "id": "page-1796794046286",
               "title": "Support NPCs",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796794060889,
+              "updatedAt": 1796849381220,
               "slides": [
                 {
                   "id": "page-1796794046286-s1",
