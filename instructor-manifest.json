@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-09T06:36:30.210Z",
+  "exportedAt": "2026-12-09T07:02:59.035Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -263,13 +263,52 @@
                     {
                       "id": "card-w1-welcome",
                       "type": "markdown",
-                      "title": "Lecture 1",
+                      "title": "Header",
                       "x": 34,
                       "y": 52,
                       "w": 737,
                       "h": 290,
                       "content": "# Outer Ring Entry\n\n1. Enter the Solaris Icarus System through the Round Table Runway\n2. Establish contact with SOLINT Asset SWAC EyeFinder\n3. Put FSV Caged Bird into stealth Orbit\n4. No witnesses\n\n##### **Do if needed:**\nTake the Hounds out of cryo.\n",
                       "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-copy-1796799257728",
+              "title": "Main (Instructor Copy)",
+              "published": false,
+              "format": "a4",
+              "updatedAt": 1796799257728,
+              "slides": [
+                {
+                  "id": "page-copy-1796799257728-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796799257728-0-0",
+                      "type": "markdown",
+                      "title": "Public Notes",
+                      "x": 34,
+                      "y": 52,
+                      "w": 737,
+                      "h": 290,
+                      "content": "# Outer Ring Entry\n\n1. Enter the Solaris Icarus System through the Round Table Runway\n2. Establish contact with SOLINT Asset SWAC EyeFinder\n3. Put FSV Caged Bird into stealth Orbit\n4. No witnesses\n\n##### **Do if needed:**\nTake the Hounds out of cryo.\n",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1796799261146",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 42,
+                      "y": 382,
+                      "w": 480,
+                      "h": 220,
+                      "content": "# This is a Elimination Mission",
+                      "zIndex": 2
                     }
                   ],
                   "strokes": []
@@ -395,7 +434,7 @@
           "pages": [
             {
               "id": "page-copy-1796796450654",
-              "title": "Map",
+              "title": "Page 1",
               "published": false,
               "format": "a4",
               "updatedAt": 1796796995093,
@@ -404,7 +443,19 @@
                   "id": "page-copy-1796796450654-s1",
                   "format": "a4",
                   "grid": "dots",
-                  "cards": [],
+                  "cards": [
+                    {
+                      "id": "card-1796798229220",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 668,
+                      "h": 616,
+                      "content": "# [Star Map](https://star-system-generator.vercel.app/catalogue?sid=my_starmap-psyche-sextans-279&preset=console)",
+                      "zIndex": 1
+                    }
+                  ],
                   "strokes": []
                 }
               ]
@@ -474,6 +525,34 @@
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-1796799145714",
+              "title": "Director",
+              "published": false,
+              "format": "a4",
+              "updatedAt": 1796799155330,
+              "slides": [
+                {
+                  "id": "page-1796799145714-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796799167018",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 480,
+                      "h": 220,
+                      "content": "# SOLINT Intermediary \n\n",
+                      "zIndex": 1
+                    }
+                  ],
                   "strokes": []
                 }
               ]
