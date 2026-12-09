@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-09T06:24:28.180Z",
+  "exportedAt": "2026-12-09T06:29:26.568Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -326,9 +326,9 @@
             {
               "id": "page-w1-update",
               "title": "Update",
-              "published": true,
+              "published": false,
               "format": "16:9",
-              "updatedAt": 1796590846066,
+              "updatedAt": 1796797636522,
               "slides": [
                 {
                   "id": "page-w1-update-s1",
@@ -409,47 +409,15 @@
           "expanded": true,
           "pages": [
             {
-              "id": "page-1796796423865",
-              "title": "Main",
-              "published": false,
-              "format": "16:9",
-              "updatedAt": 1796796994591,
-              "slides": [
-                {
-                  "id": "page-1796796423865-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
               "id": "page-copy-1796796450654",
               "title": "Map",
               "published": false,
-              "format": "16:9",
+              "format": "a4",
               "updatedAt": 1796796995093,
               "slides": [
                 {
                   "id": "page-copy-1796796450654-s1",
-                  "format": "16:9",
-                  "grid": "dots",
-                  "cards": [],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-copy-1796796442240",
-              "title": "Main (Instructor Copy)",
-              "published": false,
-              "format": "16:9",
-              "updatedAt": 1796796442240,
-              "slides": [
-                {
-                  "id": "page-copy-1796796442240-s1",
-                  "format": "16:9",
+                  "format": "a4",
                   "grid": "dots",
                   "cards": [],
                   "strokes": []
@@ -491,7 +459,7 @@
                       "y": 64,
                       "w": 608,
                       "h": 505,
-                      "content": "### SWACS Eyefinder:\n\nFriendly and upbeat freelance SWACS contractor. \nContracted by SOLINT to monitor entries/exits from the Graveyard.\n\nIs an old earth fashion lover. Will pay good money (or other things) for any scrap of ancient human fashion items or information\n\n\nIntelligence Agent\n\n\n\n\n\n\n",
+                      "content": "# SWACS Eyefinder:\n\nFriendly and upbeat freelance SWACS contractor. \nContracted by SOLINT to monitor entries/exits from the Graveyard.\n\nIs an old earth fashion lover. Will pay good money (or other things) for any scrap of ancient human fashion items or information\n\n\nIntelligence Agent\n\n\n\n\n\n\n",
                       "zIndex": 1
                     }
                   ],
@@ -508,12 +476,19 @@
                       "title": "Notes",
                       "x": 64,
                       "y": 64,
-                      "w": 480,
-                      "h": 220,
-                      "content": "Skydancer: Guard/Mercenary",
+                      "w": 678,
+                      "h": 333,
+                      "content": "# Skydancer: \nClass: Smuggler\n\nSmuggles O-Class old world medical stims (and other things) in and out of the graveyard.\nDon't ask where he gets them. \n\n",
                       "zIndex": 1
                     }
                   ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796794046286-s1796797626494",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [],
                   "strokes": []
                 }
               ]
