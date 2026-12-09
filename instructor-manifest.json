@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-09T05:24:53.002Z",
+  "exportedAt": "2026-12-09T06:24:28.180Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -31,9 +31,9 @@
             {
               "id": "page-1796765780840",
               "title": "Main",
-              "published": false,
+              "published": true,
               "format": "a4",
-              "updatedAt": 1796765807710,
+              "updatedAt": 1796796273817,
               "slides": [
                 {
                   "id": "page-1796765780840-s1",
@@ -48,7 +48,7 @@
                       "y": 64,
                       "w": 480,
                       "h": 220,
-                      "content": "### Setting: The Graveyard\n",
+                      "content": "### Setting: The Graveyard\n\n\n\n\n\n\n\n\n\n[Map Link](https://star-system-generator.vercel.app/catalogue?sid=my_starmap-psyche-sextans-279&preset=console)",
                       "zIndex": 1
                     }
                   ],
@@ -387,6 +387,162 @@
                 {
                   "id": "page-1796765803878-s1",
                   "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1796796423865",
+      "title": "Data Console",
+      "color": "#800000",
+      "expanded": true,
+      "subsections": [
+        {
+          "id": "sub-1796796423865",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-1796796423865",
+              "title": "Main",
+              "published": false,
+              "format": "16:9",
+              "updatedAt": 1796796994591,
+              "slides": [
+                {
+                  "id": "page-1796796423865-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-copy-1796796450654",
+              "title": "Map",
+              "published": false,
+              "format": "16:9",
+              "updatedAt": 1796796995093,
+              "slides": [
+                {
+                  "id": "page-copy-1796796450654-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-copy-1796796442240",
+              "title": "Main (Instructor Copy)",
+              "published": false,
+              "format": "16:9",
+              "updatedAt": 1796796442240,
+              "slides": [
+                {
+                  "id": "page-copy-1796796442240-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1796794046286",
+      "title": "NPC Catalogue",
+      "color": "#7f1d1d",
+      "expanded": true,
+      "subsections": [
+        {
+          "id": "sub-1796794046286",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-1796794046286",
+              "title": "Support NPCs",
+              "published": false,
+              "format": "a4",
+              "updatedAt": 1796794060889,
+              "slides": [
+                {
+                  "id": "page-1796794046286-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796794099304",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 608,
+                      "h": 505,
+                      "content": "### SWACS Eyefinder:\n\nFriendly and upbeat freelance SWACS contractor. \nContracted by SOLINT to monitor entries/exits from the Graveyard.\n\nIs an old earth fashion lover. Will pay good money (or other things) for any scrap of ancient human fashion items or information\n\n\nIntelligence Agent\n\n\n\n\n\n\n",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796794046286-s1796797090623",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796797155212",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 480,
+                      "h": 220,
+                      "content": "Skydancer: Guard/Mercenary",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1796794336224",
+      "title": "The Graveyard Map",
+      "color": "#a16207",
+      "expanded": true,
+      "subsections": [
+        {
+          "id": "sub-1796794336224",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-1796794336224",
+              "title": "\"Solar System\" Map",
+              "published": false,
+              "format": "a4",
+              "updatedAt": 1796796422277,
+              "slides": [
+                {
+                  "id": "page-1796794336224-s1",
+                  "format": "a4",
                   "grid": "dots",
                   "cards": [],
                   "strokes": []
