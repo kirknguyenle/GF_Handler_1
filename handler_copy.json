@@ -1998,7 +1998,7 @@
       "subsections": [
         {
           "id": "sub-1796796423865",
-          "title": "Briefings",
+          "title": "Iterface",
           "expanded": true,
           "pages": [
             {
@@ -2041,12 +2041,12 @@
       "subsections": [
         {
           "id": "sub-1796867656816",
-          "title": "Briefings",
+          "title": "Assets",
           "expanded": true,
           "pages": [
             {
               "id": "page-1796867656816",
-              "title": "Main",
+              "title": "Clearance A",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796867656816,
@@ -2072,12 +2072,12 @@
       "subsections": [
         {
           "id": "sub-1796867634581",
-          "title": "Briefings",
+          "title": "Dossiers",
           "expanded": true,
           "pages": [
             {
               "id": "page-1796867634581",
-              "title": "Main",
+              "title": "Example",
               "published": true,
               "format": "16:9",
               "updatedAt": 1796867634581,
