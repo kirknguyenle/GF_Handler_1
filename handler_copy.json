@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-10T01:54:43.518Z",
+  "exportedAt": "2026-12-11T01:45:56.779Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -2426,10 +2426,32 @@
                       "title": "Notes",
                       "x": 29,
                       "y": 38,
-                      "w": 574,
-                      "h": 292,
+                      "w": 585,
+                      "h": 157,
                       "content": "### Ace Pilots of the Northern Imperial Periphery \n\nImperial Kill Squad, Two flights of 4.\n\nSquad A: \nZweiHander, Gladius, Saber and Claymore\n\nSquad B:\nMontante, Rapier, Falchion, Cutlass",
                       "zIndex": 1
+                    },
+                    {
+                      "id": "card-1796951717030",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 35,
+                      "y": 243,
+                      "w": 639,
+                      "h": 288,
+                      "content": "# Vital Frame Zweihander\n\n### Mid-weight enforcer class frame. Generalist loadout.\n\n### Loadout:\n#### Kinetic Linear Rifle (Standard Foundation Issue)\n#### (Company A) \"Soft Lock\" Bazooka\n#### (Company C) Dual \"Phase C\" Plasma repeaters\n#### Standard Issue Dual Beam Sabers\n\n\n### Pilot: Ming-Lu Nguyen\n\n### Rank: 1st Commander\n\n### Pilot Rating: A+ \n\n",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1796951849231-8pm",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 31,
+                      "y": 575,
+                      "w": 699,
+                      "h": 301,
+                      "content": "# Vital Frame Montante\n\n### Heavy Tetrapod, A2AD Specialist\n\n### Loadout (Make Later)\n\n### Pilot: Titus Livius\n### Rank: 1st Lieutenant \n\n### Pilot Rating: A-\n\n\n#### They are a historian at heart. They enlisted as pilot to pay the bills. and they are pretty good at it. This deployment is a dream come true for them.\n\n",
+                      "zIndex": 3
                     }
                   ],
                   "strokes": []
@@ -2553,6 +2575,22 @@
               "slides": [
                 {
                   "id": "page-1796850563080-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-1796951425113",
+              "title": "Yalith War Tribes",
+              "published": false,
+              "format": "a4",
+              "updatedAt": 1796951659622,
+              "slides": [
+                {
+                  "id": "page-1796951425113-s1",
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
@@ -5493,11 +5531,54 @@
               "id": "page-1796865146760",
               "title": "Main",
               "published": true,
-              "format": "16:9",
+              "format": "a4",
               "updatedAt": 1796865146760,
               "slides": [
                 {
                   "id": "page-1796865146760-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796952376747",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 672,
+                      "h": 1029,
+                      "content": "# Companies and Organizations\n### Solar Imperial Directorate:\n#### Often refereed to by both its citizens, and dissenters as \"The Empire\". It grew out of the remnants of what once was an peaceful, accepting, even egalitarian stellar nation. \nAfter the collapse of the artificial wormhole network, technocrats, who were simply tolerated in this forgotten nation, took advantage of the chaos and consolidated power. After centuries of struggling, with each other; an understanding was reached, and the Foundation was born. Shortly afterwards, the first Gorgons made planetfall. As the the desperate pieces of humanity scattered across the stars scrambled; the foundation proposed a solution. Fealty to their ideals, and their worlds would be kept safe. \nThus, the Solar Imperial Directorate was born. \n\n#### Life in the Directorate is harsh, and often miserable, but many feel it is preferable to the Gorgons. It's either this, or the vast emptiness and madness from the Void. Right?\n\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### ",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1796952365962",
+      "title": "Session 13",
+      "color": "#800000",
+      "expanded": true,
+      "subsections": [
+        {
+          "id": "sub-1796952365962",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-1796952365962",
+              "title": "Main",
+              "published": true,
+              "format": "16:9",
+              "updatedAt": 1796952365962,
+              "slides": [
+                {
+                  "id": "page-1796952365962-s1",
                   "format": "16:9",
                   "grid": "dots",
                   "cards": [],
