@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-11T01:45:56.779Z",
+  "exportedAt": "2026-12-11T02:02:02.068Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -226,6 +226,25 @@
                       "w": 663,
                       "h": 412,
                       "content": "# Setting: The Graveyard\n\nThe artificial wormhole network collapsed the same day the gorgons arrived. It dumped 3 empires worth of secrets into a grand stellar graveyard.\n\nYour Handler, T4, and a handful hapless hounds are being sent in to dig out those secrets for the foundation. \n\nYou aren't expected to come back.\n\n\n\n\nLadies and Mutts, welcome to the Solaris Icarus. \nThis is the home of holy grail for us pilots.\nThis is the place where best of the best across the galaxy venture here to test their mettle.\nTo fight with no loyalties or order holding them back.\nWelcome to the round table.\nGood Luck. We will need it.\n\nThe Graveyard is a messy and dangerous place. Don't believe me? Go on the, take a look.\n### [Click Here](https://star-system-generator.vercel.app/catalogue?sid=my_starmap-psyche-sextans-279&preset=console)",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-syllabus-s1796953929917",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1796953937255",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 47,
+                      "y": 71,
+                      "w": 706,
+                      "h": 818,
+                      "content": "# Solar Imperial Directorate:\n#### Often refereed to by both its citizens, and dissenters as \"The Empire\". It grew out of the remnants of what once was an peaceful, accepting, even egalitarian stellar nation. \nAfter the collapse of the artificial wormhole network, much of the technology that connected an entire grand stellar society collapsed with it. \n#### Local governments collapsed, and basic resources became scant. Although human life persisted, knowledge of the forgotten technologies, and the ideals that created them, did not. You simply survived by being smarter, faster, and more ruthless than the other person.\nIn this harsh environment, a select few began to attempt to reverse engineer the relicts that they could get their hands on. Crude, and with none of the finesse of their predecessors, but effective all the same. With the proliferation of new technologies, small pockets of these societal remnants began to consolidate power and resources, with the heralds of these rediscoveries at the helm of these groups.\n\nShortly afterwards, the first Gorgons made planetfall. As the the desperate pieces of humanity scattered across the stars scrambled; the foundation proposed a solution. Fealty to their ideals, and their worlds would be kept safe. \nThus, the Solar Imperial Directorate was born. \n\n#### Life in the Directorate is harsh, and often miserable, but many feel it is preferable to the Gorgons. It's either this, or the vast emptiness and madness from the Void. Right?\n",
                       "zIndex": 1
                     }
                   ],
@@ -5547,7 +5566,7 @@
                       "y": 64,
                       "w": 672,
                       "h": 1029,
-                      "content": "# Companies and Organizations\n### Solar Imperial Directorate:\n#### Often refereed to by both its citizens, and dissenters as \"The Empire\". It grew out of the remnants of what once was an peaceful, accepting, even egalitarian stellar nation. \nAfter the collapse of the artificial wormhole network, technocrats, who were simply tolerated in this forgotten nation, took advantage of the chaos and consolidated power. After centuries of struggling, with each other; an understanding was reached, and the Foundation was born. Shortly afterwards, the first Gorgons made planetfall. As the the desperate pieces of humanity scattered across the stars scrambled; the foundation proposed a solution. Fealty to their ideals, and their worlds would be kept safe. \nThus, the Solar Imperial Directorate was born. \n\n#### Life in the Directorate is harsh, and often miserable, but many feel it is preferable to the Gorgons. It's either this, or the vast emptiness and madness from the Void. Right?\n\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### ",
+                      "content": "# Companies and Organizations\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### ",
                       "zIndex": 1
                     }
                   ],
@@ -5561,7 +5580,7 @@
     },
     {
       "id": "sec-1796952365962",
-      "title": "Session 13",
+      "title": "Stellar Nations",
       "color": "#800000",
       "expanded": true,
       "subsections": [
@@ -5572,16 +5591,28 @@
           "pages": [
             {
               "id": "page-1796952365962",
-              "title": "Main",
-              "published": true,
-              "format": "16:9",
-              "updatedAt": 1796952365962,
+              "title": "Naerath War Bands",
+              "published": false,
+              "format": "a4",
+              "updatedAt": 1796953570182,
               "slides": [
                 {
                   "id": "page-1796952365962-s1",
-                  "format": "16:9",
+                  "format": "a4",
                   "grid": "dots",
-                  "cards": [],
+                  "cards": [
+                    {
+                      "id": "card-1796953703653",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 66,
+                      "y": 30,
+                      "w": 674,
+                      "h": 1084,
+                      "content": "# Naerath War Bands\n\n### What the Naerath War Bands once were, has been lost to time. Whatever they were, they stood above ",
+                      "zIndex": 1
+                    }
+                  ],
                   "strokes": []
                 }
               ]
