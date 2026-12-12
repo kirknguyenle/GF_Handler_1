@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-12T01:10:07.821Z",
+  "exportedAt": "2026-12-12T03:04:26.993Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -2873,7 +2873,7 @@
                       "y": 64,
                       "w": 675,
                       "h": 277,
-                      "content": "# Insane Remnants of the Foundation's 3rd Fleet. \n\nDue to a freak accident with a Kaush-Taylor Void Drive, the entire fleet came out of void space, with broken reactors and transponders, right into the graveyard, just over 3 years ago. \n\nI guess the graveyard will make anyone go crazy these days.",
+                      "content": "# Insane Remnants of the Foundation's 3rd Fleet. \n\nDue to a freak accident with a Kaush-Taylor Void Drive, the entire fleet came out of void space, with broken reactors and transponders, right into the graveyard, just over 3 years ago. \n\nI guess the graveyard will make anyone go crazy these days.\n\n(These Fellers are all HARPIES)",
                       "zIndex": 1
                     }
                   ],
@@ -6111,10 +6111,10 @@
                       "id": "card-1796952376747",
                       "type": "markdown",
                       "title": "Notes",
-                      "x": 64,
-                      "y": 64,
-                      "w": 672,
-                      "h": 1029,
+                      "x": 29,
+                      "y": 65,
+                      "w": 741,
+                      "h": 1031,
                       "content": "# Companies and Organizations\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### Doner Arms: \n#### Doner Arms is a major military contractor for the Solar Imperial Directorate\n\n### Ga Trung Systems:\n#### Major military contractor, specializing in energy weapons\n\n\n### Albatross Arms: \n#### Prolific Weapons manufacture, small arms, kinetic weapons, etc",
                       "zIndex": 1
                     }
@@ -6134,7 +6134,7 @@
                       "y": 65,
                       "w": 747,
                       "h": 1045,
-                      "content": "# Technologies and Sci-Fi Jargon\n\n",
+                      "content": "# Technologies and Sci-Fi Jargon\n### Kaush-Taylor Void Drive:\n#### A FTL Drive, it works by bending/projecting a tunnel of real-space into void-space. The Collapse of this projection, is a almost assuredly the certain death, or conversion to harpies, of all hands.\n\n",
                       "zIndex": 1
                     }
                   ],
@@ -6178,6 +6178,68 @@
                       "w": 674,
                       "h": 1084,
                       "content": "# Naerath War Bands\n\n### What the Naerath War Bands once were, has been lost to time. Whatever they were, they stood above ",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sec-1797038129381",
+      "title": "Homebrew Endgame Condtions",
+      "color": "#991b1b",
+      "expanded": true,
+      "subsections": [
+        {
+          "id": "sub-1797038129381",
+          "title": "Briefings",
+          "expanded": true,
+          "pages": [
+            {
+              "id": "page-1797038129381",
+              "title": "Main",
+              "published": false,
+              "format": "a4",
+              "updatedAt": 1797038443101,
+              "slides": [
+                {
+                  "id": "page-1797038129381-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797038184685",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 686,
+                      "h": 1028,
+                      "content": "# Operational Strain\n### Operation Start: \n#### Everything is going as well as it can\n\n### Business as usual: \n#### We get our research/intel objectives from command, or we already have them, and its going smoothly. \n\n### Too many variables: \n#### There is too much to handle. To many things going on in the graveyard.\n\n",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1797038129381-s1797038339394",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797038354520",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 672,
+                      "h": 1008,
+                      "content": "# Round Table Strain: \n\n### Round Table Strain increases to high if (A: 1 world tree Ace is killed or B: If half of trauma team is killed at the round table) \n### Round Table Dynamics Strain: (If the Low Strain Objectives are ignored for long enough (1 Session) add +1 to Round Table Strain\n\nFlip General Round Table Strain at 4\n\n### Low Strain: \n\n1: A pair of round table hopefuls deploy and are detected at the edge of the Round Table Runway\\\n2: Two flights of hopefuls deploy, headed for one of our system assets\\\n3: A class C+ round table Ace is detected at the edge of the round table runway\\\n4: A round table Ace duel has spiraled directly into the location of our next objective\\\n5: Our target has maneuvered into forcing us to go through the round table itself in order to reach them. The only way is through\\\n6: A High value ace/rival pilot has been confirmed to have deployed to the round table.\n\n\n\n\n### High Strain: \n\n1: A large flight of Round table hopefuls, led by a round table ace are headed toward our current operating base.\\\n2: We are ambushed by several round table aces, with naval support.\\\n3: A NPC has betrayed us to bounty hunters. Main power is killed, and S+ class mercenaries are upon us. \n4: The round table's skies have been full of light and fire for the last 48 hours. SOLINT has ordered us to clear it out. No survivors.\\\n5: An uncountable amount of vital frames have been flooding into the round table for the past 72 hours. Multiple fleets, those we recognize, and those we don't have lit up the sky around it. Whatever they want, it must be valuable. SOLINT has ordered us to go get it. \\\n6: \n",
                       "zIndex": 1
                     }
                   ],
