@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-12T03:04:26.993Z",
+  "exportedAt": "2026-12-12T04:31:06.133Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -156,34 +156,6 @@
                       ],
                       "svgMarkup": "<svg viewBox=\"0 0 460 245\" width=\"100%\" height=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"225\" cy=\"123\" r=\"112\" fill=\"#008000\" stroke=\"#008040\" stroke-width=\"3\"/><g><line x1=\"141\" y1=\"199\" x2=\"291\" y2=\"37\" stroke=\"#0080c0\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"291,37 288.3,48.7 279.5,40.5\" fill=\"#0080c0\"/></g><g><line x1=\"307\" y1=\"205\" x2=\"153\" y2=\"35\" stroke=\"#0080c0\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"153,35 164.4,38.7 155.5,46.7\" fill=\"#0080c0\"/></g><text x=\"204\" y=\"49\" font-family=\"Inter, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#0f172a\">VFLX</text><text x=\"301\" y=\"229\" font-family=\"Inter, sans-serif\" font-size=\"15\" font-weight=\"700\" fill=\"#8000ff\">Missrya Arms</text></svg>",
                       "zIndex": 2
-                    }
-                  ],
-                  "strokes": []
-                }
-              ]
-            },
-            {
-              "id": "page-1796768022483",
-              "title": "Enemy Ace Squadron, Trauma Team",
-              "published": false,
-              "format": "a4",
-              "updatedAt": 1796768023928,
-              "slides": [
-                {
-                  "id": "page-1796768022483-s1",
-                  "format": "a4",
-                  "grid": "dots",
-                  "cards": [
-                    {
-                      "id": "card-1796768051614",
-                      "type": "markdown",
-                      "title": "Notes",
-                      "x": 64,
-                      "y": 64,
-                      "w": 574,
-                      "h": 292,
-                      "content": "### Ace Pilots of the Northern Imperial Periphery \n\nImperial Kill Squad, Two flights of 4.\n\nSquad A: \nZweiHander, Gladius, Saber and Claymore\n\nSquad B:\nMontante, Rapier, Falchion, Cutlass",
-                      "zIndex": 1
                     }
                   ],
                   "strokes": []
@@ -2992,11 +2964,11 @@
                       "id": "card-1796805348548-0-0",
                       "type": "markdown",
                       "title": "Notes",
-                      "x": 29,
-                      "y": 38,
+                      "x": 37,
+                      "y": 74,
                       "w": 585,
                       "h": 157,
-                      "content": "### Ace Pilots of the Northern Imperial Periphery \n\nImperial Kill Squad, Two flights of 4.\n\nSquad A: \nZweiHander, Gladius, Saber and Claymore\n\nSquad B:\nMontante, Rapier, Falchion, Cutlass",
+                      "content": "# Trauma Team\n### Ace Pilots of the Northern Imperial Periphery \n\nImperial Kill Squad, Two flights of 4.\n\nSquad A: \nZweiHander, Gladius, Saber and Claymore\n\nSquad B:\nMontante, Rapier, Falchion, Cutlass",
                       "zIndex": 1
                     },
                     {
@@ -3020,6 +2992,25 @@
                       "h": 301,
                       "content": "# Vital Frame Montante\n\n### Heavy Tetrapod, A2AD Specialist\n\n### Loadout (Make Later)\n\n### Pilot: Titus Livius\n### Rank: 1st Lieutenant \n\n### Pilot Rating: A-\n\n\n#### They are a historian at heart. They enlisted as pilot to pay the bills. and they are pretty good at it. This deployment is a dream come true for them.\n\n",
                       "zIndex": 3
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-copy-1796805348548-s1797046784143",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797046808705",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 29,
+                      "y": 40,
+                      "w": 480,
+                      "h": 220,
+                      "content": "# Infection Team \n\n\nClass B- Round Table Aces\n\n\n",
+                      "zIndex": 1
                     }
                   ],
                   "strokes": []
@@ -5961,7 +5952,19 @@
                   "id": "page-1796799899664-s1",
                   "format": "16:9",
                   "grid": "dots",
-                  "cards": [],
+                  "cards": [
+                    {
+                      "id": "card-1797046893441",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 480,
+                      "h": 220,
+                      "content": "# Gorgon Report: Solarus Icarus\n#### Author: Independent Mercenary EyeFinder:\n\n### Sitrep: \nThere are two spacefairing weight gorgons, with type and class unknown. \nIt is unknown whether or not those gorgons have hangers or not",
+                      "zIndex": 1
+                    }
+                  ],
                   "strokes": []
                 }
               ]
@@ -6139,6 +6142,25 @@
                     }
                   ],
                   "strokes": []
+                },
+                {
+                  "id": "page-1796865146760-s1797047688111",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797047691565-hmq",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 25,
+                      "y": 70,
+                      "w": 747,
+                      "h": 1045,
+                      "content": "# Gorgon Terms\n### Space-Fairing Gorgon:\n#### A Kaiju sized Gorgon, capable of interstellar/orbital travel.\n\n### Hangers:\n#### Smaller Gorgons that hang onto space-fairing class Gorgons\n\n\n",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
                 }
               ]
             }
@@ -6220,7 +6242,7 @@
                       "y": 64,
                       "w": 686,
                       "h": 1028,
-                      "content": "# Operational Strain\n### Operation Start: \n#### Everything is going as well as it can\n\n### Business as usual: \n#### We get our research/intel objectives from command, or we already have them, and its going smoothly. \n\n### Too many variables: \n#### There is too much to handle. To many things going on in the graveyard.\n\n",
+                      "content": "# Graveyard Conflict Intensity\n### Operation Start: (Starts as Quiet as Can Be) \n#### Starts as Quiet as Can Be: Round Table Aces only appear one at a time. There is a maximum of two gorgons in system at any given time. \nNo SID Navy assets in situ. \nSector Defense has normal levels of activity. \nMinimal Corporate presence.\nRound Table is mostly hopefuls, with the occasional ace.\n\n### Business as usual: \n#### We get our research/intel objectives from command, or we already have them, and its going smoothly. \nNo SID Navy assets in situ\nSector Defense has ramped up activity\nStar Wolves have activated some BWC assets. \nBound by Friendship starts to appear.\n\n\n### We are starting to draw eyes.\nWe get our research/intel objectives from command, or we already have them, but there are lots of variables to manage. \nSID flotilla is now in system. \n\n\n\n### Too many variables: \n#### There is too much to handle. To many things going on in the graveyard.\n\n",
                       "zIndex": 1
                     }
                   ],
@@ -6239,7 +6261,45 @@
                       "y": 64,
                       "w": 672,
                       "h": 1008,
-                      "content": "# Round Table Strain: \n\n### Round Table Strain increases to high if (A: 1 world tree Ace is killed or B: If half of trauma team is killed at the round table) \n### Round Table Dynamics Strain: (If the Low Strain Objectives are ignored for long enough (1 Session) add +1 to Round Table Strain\n\nFlip General Round Table Strain at 4\n\n### Low Strain: \n\n1: A pair of round table hopefuls deploy and are detected at the edge of the Round Table Runway\\\n2: Two flights of hopefuls deploy, headed for one of our system assets\\\n3: A class C+ round table Ace is detected at the edge of the round table runway\\\n4: A round table Ace duel has spiraled directly into the location of our next objective\\\n5: Our target has maneuvered into forcing us to go through the round table itself in order to reach them. The only way is through\\\n6: A High value ace/rival pilot has been confirmed to have deployed to the round table.\n\n\n\n\n### High Strain: \n\n1: A large flight of Round table hopefuls, led by a round table ace are headed toward our current operating base.\\\n2: We are ambushed by several round table aces, with naval support.\\\n3: A NPC has betrayed us to bounty hunters. Main power is killed, and S+ class mercenaries are upon us. \n4: The round table's skies have been full of light and fire for the last 48 hours. SOLINT has ordered us to clear it out. No survivors.\\\n5: An uncountable amount of vital frames have been flooding into the round table for the past 72 hours. Multiple fleets, those we recognize, and those we don't have lit up the sky around it. Whatever they want, it must be valuable. SOLINT has ordered us to go get it. \\\n6: \n",
+                      "content": "# Round Table Strain: \n\n### Round Table Strain increases to high if (A: 1 world tree Ace is killed or B: If half of trauma team is killed at the round table) \n### Round Table Dynamics Strain: (If the Low Strain Objectives are ignored for long enough (1 Session) add +1 to Round Table Strain\n\nFlip General Round Table Strain at 4\n\n### Low Strain: \n\n1: A pair of round table hopefuls deploy and are detected at the edge of the Round Table Runway\\\n2: Two flights of hopefuls deploy, headed for one of our system assets\\\n3: A class C+ round table Ace is detected at the edge of the round table runway\\\n4: A round table Ace duel has spiraled directly into the location of our next objective\\\n5: Our target has maneuvered into forcing us to go through the round table itself in order to reach them. The only way is through\\\n6: A High value ace/rival pilot has been confirmed to have deployed to the round table.\n\n\n\n\n### High Strain: \n\n1: A large flight of Round table hopefuls, led by a round table ace are headed toward our current operating base.\\\n2: We are ambushed by several round table aces, with naval support.\\\n3: A NPC has betrayed us to bounty hunters. Main power is killed, and S+ class mercenaries are upon us. \n4: The round table's skies have been full of light and fire for the last 48 hours. SOLINT has ordered us to clear it out. No survivors.\\\n5: An uncountable amount of vital frames have been flooding into the round table for the past 72 hours. Multiple fleets, those we recognize, and those we don't have lit up the sky around it. Whatever they want, it must be valuable. SOLINT has ordered us to go get it. \\\n6: \"What the hell\" Everyone, Deploy to the round table immediately. \n\n",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1797038129381-s1797046063914",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797046067439-4pr",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 88,
+                      "y": 88,
+                      "w": 672,
+                      "h": 1008,
+                      "content": "# Star Wolves Strain: \n\n\n### Increase Star Wolves Strain to High if: \n\n\n\n\n",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1797038129381-s1797046389180",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797046390169",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 480,
+                      "h": 220,
+                      "content": "# Condtions for Yalith Khanate \n\n### ",
                       "zIndex": 1
                     }
                   ],
