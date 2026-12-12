@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-12T00:07:53.443Z",
+  "exportedAt": "2026-12-12T01:10:07.821Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -246,6 +246,201 @@
                       "h": 818,
                       "content": "# Solar Imperial Directorate:\n#### Often refereed to by both its citizens, and dissenters as \"The Empire\". It grew out of the remnants of what once was an peaceful, accepting, even egalitarian stellar nation. \nAfter the collapse of the artificial wormhole network, much of the technology that connected an entire grand stellar society collapsed with it. \n#### Local governments collapsed, and basic resources became scant. Although human life persisted, knowledge of the forgotten technologies, and the ideals that created them, did not. You simply survived by being smarter, faster, and more ruthless than the other person.\nIn this harsh environment, a select few began to attempt to reverse engineer the relicts that they could get their hands on. Crude, and with none of the finesse of their predecessors, but effective all the same. With the proliferation of new technologies, small pockets of these societal remnants began to consolidate power and resources, with the heralds of these rediscoveries at the helm of these groups. After decades of conflict, a stalemate between these technocrats was reached. In order to move forward with each of their individual ambitions, an understanding needed to be reached, and thus the Foundation was formed. Shortly afterwards, the first Gorgons made planetfall, on the periphery of all the reconnected systems. As the the desperate pieces of humanity scattered across the stars scrambled; the foundation proposed a solution. Fealty to their ideals, and their worlds would be kept safe. \nThus, the Solar Imperial Directorate was born. \n\n#### Life in the Directorate is harsh, and often miserable, but many feel it is preferable to the Gorgons. It's either this, or the vast emptiness and madness from the Void. Right?\n",
                       "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-copy-1797034560381",
+              "title": "T4 Playbook",
+              "published": false,
+              "format": "16:9",
+              "updatedAt": 1797034569054,
+              "slides": [
+                {
+                  "id": "page-copy-1797034560381-s1",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797036044885-gk5",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 34,
+                      "y": 52,
+                      "w": 680,
+                      "h": 326,
+                      "content": "# Träumerin 4: (Dreamer 4/T4)\n\nHer fans called her VH, short for Verzweiflung Heilen (translated to: “cure despair”) \nBecause if you saw her emblem, you knew you were going home. \nAs a pilot, she didn’t have kill marks, she marked for every 100 lives saved. \nBut she punched the wrong suit, at the wrong Gala\n\nThe courts deemed her unfit for pilot work until the next mental assessment cycle. \nAssigned to command a penal cadre, under an uncaring sector command. \nIn order to still save lives, her cadre must be perfect, unquestioning, an extension of her will. \nShe will do whatever it takes to accomplish that.\n\n\n",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1797036060862",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 769,
+                      "y": 54,
+                      "w": 483,
+                      "h": 644,
+                      "content": "# Description:\nAt a lean but built 5\" 7', Dreamer 4 isn't what you would call intimidating. She doesn't have her eyes replaced, nor deeply cut scars. Short, but soft looking auburn hair, and what some would call a soft face. \n\nShe is often seen wearing a black tank top/sports bra, with a forest green bomber jacket on top. Brown leather fingerless gloves, and a pair of metal framed sunglasses. \\\n(She lacks the optical augmentations often found on other ace pilots.)\\\nOften seen donning light brown cargo pants, with a nylon belt, adorned with a sidearm, an Albatross KN-42 (9mm), with optic and light. \\\nAlso adorned on the belt is a parallel draw standard bayonet (M9 Bayonet Style)\n\n\nShe has arm scars, from her \"Class C\" augmentations. \nA neural interface at the back of her neck. \n\n",
+                      "zIndex": 2
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-copy-1797034560381-s5",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797034560381-4-0",
+                      "type": "markdown",
+                      "title": "Sex Play",
+                      "x": 8,
+                      "y": 333,
+                      "w": 488,
+                      "h": 221,
+                      "content": "# Sex Play\n### When you have sex with a Girl, ask it whether it thinks it did a good job. If you\nagree, give it a Tag and it gets +2 to the next time it Goes Off-Duty. If you disagree,\nPunish it",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1797034560381-4-1",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 8,
+                      "y": 31,
+                      "w": 497,
+                      "h": 275,
+                      "content": "# Handler Type: Dogrunner\n\n### Personal Bonds and NPC Bonds:\n(Probably Lani/Lady's character)\\\n\"Skydancer\" (NPC)\n\n\n\n\n\n\n### Intense Bonds\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1797034560381-4-2",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 506,
+                      "y": 27,
+                      "w": 782,
+                      "h": 658,
+                      "content": "# Responsibilities\n● Make your Handler Plays when appropriate,\ninteresting, or necessary.\\\n● Portray the world in a way that is complex, meaningful, and honest to the Girl’s experiences (if not honest overall).\\\n● Be a fan of the characters, but don’t let them have it easy. Provide challenges from both the Foundation and the Gorgon threat for the players to overcome.\\\n● Provide the Pilots with any information they are authorized to know.\\\n● Push them into situations that keep them on edge.\n# Make Plays When…\n● Your Responsibilities call for it.\\\n● Another Play calls for it.\\\n● Things are slowing down or people are looking for orders.\\\n● They’re getting too comfortable.\\\n# Plays\n● Brief Them on the Situation\\\n● Punish Them\\\n● Escalate the Situation\\\n● Introduce the Support\\\n● Mess with their Status, Tags, or Assets\\\n● Place an Expectation on Them\\\n● Make a mistake and blame them for it.\\\n● Treat them like dogs.\\\n● Dress Them Down.",
+                      "zIndex": 3
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-copy-1797034560381-s1797035128721",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797035161231-635",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 1,
+                      "y": 393,
+                      "w": 532,
+                      "h": 343,
+                      "content": "# Dogrunner Advancement Triggers\n### Capture and convert a Rebel or Harpy.\n### Hold a successful public relations event with your Cadre.\n### Have a Girl’s starting identities completely replaced with ones useful to you.\n### Have all Girls except your Ace be Dogs.\n### Fail a mission and blame it on someone else.\n### Have a Girl try to kill you and survive the attempt.\n### Punish a Girl bad enough that it begs you to stop, and then keep going",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1797035131673-3ea",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 1,
+                      "y": -2,
+                      "w": 660,
+                      "h": 395,
+                      "content": "# Dress Them Down\n### When you’re going to punish them or want to, you can instead pick 1-3 of the following. Reduce their Status for each. If this makes them The Dog, give them a Tag.\n●\nInsult their capabilities or competency.\\\n●\nInsult their appearance or attractiveness.\\\n●\nDismiss them because of their gender, sexuality, age, or something else they can’t do anything about.\\\n●\nCall them a dog, mutt, or stray.\\\n●\nStrike them, grab them, or restrain them.\\\n●\nCall someone else over to pick one, or force another Girl to do it.\\\n●\nTell them to do something demeaning or risk a proper Punishment.\\\n●\nEnd the dressing down with an order for them to get out of your sight.\\\n●\nEnd the dressing down by deciding they deserve a proper Punishment after all.",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1797035222694",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 665,
+                      "y": 3,
+                      "w": 519,
+                      "h": 161,
+                      "content": "# No Rest For Hounds\nRather than The Dog being the lowest Status Girl, when a\nGirl becomes The Dog, it stays The Dog until it receives\nPunishment or becomes the Ace (its Status can still\nchange, but it’ll stay The Dog even when it increases in\nStatus).",
+                      "zIndex": 3
+                    },
+                    {
+                      "id": "card-1797035254923",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 671,
+                      "y": 168,
+                      "w": 480,
+                      "h": 220,
+                      "content": "# Sex Play\nWhen you have sex with a Girl, ask it whether it thinks it\ndid a good job. If you agree, give it a Tag and it gets +2 to\nthe next time it Goes Off-Duty. If you disagree, Punish it.",
+                      "zIndex": 4
+                    },
+                    {
+                      "id": "card-1797035263558",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 540,
+                      "y": 397,
+                      "w": 721,
+                      "h": 320,
+                      "content": "# Hound Rankings\n\nAce:\n\n\nWings:\n\n\nDog:",
+                      "zIndex": 5
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-copy-1797034560381-s1797035188988",
+                  "format": "16:9",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797035192378-hfr",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 7,
+                      "y": 28,
+                      "w": 643,
+                      "h": 270,
+                      "content": "# Callsign: \n# Frame Name:\n# Pronouns\n",
+                      "zIndex": 1
+                    },
+                    {
+                      "id": "card-1797035198509-ld5",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 3,
+                      "y": 317,
+                      "w": 644,
+                      "h": 397,
+                      "content": "# Tags:",
+                      "zIndex": 2
+                    },
+                    {
+                      "id": "card-1797035359961",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 690,
+                      "y": 323,
+                      "w": 565,
+                      "h": 390,
+                      "content": "# Notes",
+                      "zIndex": 3
+                    },
+                    {
+                      "id": "card-1797035474857-0t0",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 686,
+                      "y": 33,
+                      "w": 566,
+                      "h": 269,
+                      "content": "# Gear: \nThe heavily modified FSV Caged Bird, a Deutoros class science cruiser. Equipped for self sustaining long term operations by SOLINT Assets. \\\nA SWACS mercenary on indefinite payroll\\\nDeniability status (Do what it takes, ignore the politics, you aren't affiliated anyways)\\\nA toy cabinet given by the \"Intermediary\"\nThe crew and soldiers required to run the caged bird. Far fewer than that usually required by a vessel of it's size, but plenty to keep the Girls in line. \n\n\n\n\n",
+                      "zIndex": 4
                     }
                   ],
                   "strokes": []
@@ -2499,7 +2694,7 @@
                       "y": 59,
                       "w": 608,
                       "h": 505,
-                      "content": "# SWACS Eyefinder:\n\nFriendly and upbeat freelance SWACS contractor. \nContracted by SOLINT to monitor entries/exits from the Graveyard.\n\nIs an old earth fashion lover. Will pay good money (or other things) for any scrap of ancient human fashion items or information\n\n\nIntelligence Agent\n\n\n\n\n\n\n",
+                      "content": "# SWACS Eyefinder:\n\nFriendly and upbeat freelance SWACS contractor. \nContracted by SOLINT to monitor entries/exits from the Graveyard.\n\nIs an old earth fashion lover. Will pay good money (or other things) for any scrap of ancient human fashion items or information\n\n\nIntelligence Agent\n\n\n\n\n\nCaptain of the \"Artist Eye\" \nThe \"Artist's Eye\" is a true ship of Theseus. She has the displacement of a destroyer, but looks nothing like those of the many rebel factions, or anything found in the Solar Imperial Directorate.\nShe was flying before Eyefinder was born, and they intend for her to fly long after they retire. She has been modified, tweaked, and overhauled dozens, perhaps hundreds of times over. She is a unholy amalgamation of countless relics, experimental technologies, and superstitious keepsakes.\nThat said, her capabilities are unrivaled, and so is the deniability of Eyefinder's work.\n\n\n\n",
                       "zIndex": 1
                     },
                     {
@@ -2812,7 +3007,7 @@
                       "y": 243,
                       "w": 639,
                       "h": 288,
-                      "content": "# Vital Frame Zweihander\n\n### Mid-weight enforcer class frame. Generalist loadout.\n\n### Loadout:\n#### Kinetic Linear Rifle (Standard Foundation Issue)\n#### (Company A) \"Soft Lock\" Bazooka\n#### (Company C) Dual \"Phase C\" Plasma repeaters\n#### Standard Issue Dual Beam Sabers\n\n\n### Pilot: Ming-Lu Nguyen\n\n### Rank: 1st Commander\n\n### Pilot Rating: A+ \n\n",
+                      "content": "# Vital Frame Zweihander\n\n### Mid-weight enforcer class frame. Generalist loadout.\n\n### Loadout:\n#### Kinetic Linear Rifle (Standard Foundation Issue) (Albatross Arms)\n#### Doner  \"Soft Lock\" Bazooka\n#### Ga-Trứng Dual \"Phase C\" Plasma repeaters\n#### Standard Issue Dual Beam Sabers\n\n\n### Pilot: Ming-Lu Nguyen\n\n### Rank: 1st Commander\n\n### Pilot Rating: A+ \n\n",
                       "zIndex": 2
                     },
                     {
@@ -5920,7 +6115,26 @@
                       "y": 64,
                       "w": 672,
                       "h": 1029,
-                      "content": "# Companies and Organizations\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### ",
+                      "content": "# Companies and Organizations\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### Doner Arms: \n#### Doner Arms is a major military contractor for the Solar Imperial Directorate\n\n### Ga Trung Systems:\n#### Major military contractor, specializing in energy weapons\n\n\n### Albatross Arms: \n#### Prolific Weapons manufacture, small arms, kinetic weapons, etc",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796865146760-s1797037120576",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797037711134",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 21,
+                      "y": 65,
+                      "w": 747,
+                      "h": 1045,
+                      "content": "# Technologies and Sci-Fi Jargon\n\n",
                       "zIndex": 1
                     }
                   ],
