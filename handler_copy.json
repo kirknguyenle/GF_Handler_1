@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-16T01:02:21.571Z",
+  "exportedAt": "2026-12-16T23:57:09.350Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -3125,9 +3125,9 @@
                       "title": "Notes",
                       "x": 64,
                       "y": 64,
-                      "w": 624,
-                      "h": 319,
-                      "content": "# Orbital Ring Starchaser:\nStarchaser was a massive orbital ring shipyard built by the Kathargi Star Empire Eons ago. \nIt was then settled by humans some 2000 years ago. \n\nIt is unknown how it survived the AW Calamity",
+                      "w": 670,
+                      "h": 1059,
+                      "content": "# Orbital Ring Starchaser:\nStarchaser was a massive orbital ring shipyard built by the Kathargi Star Empire Eons ago. \nIt was then settled by humans some 2000 years ago. \n\nIt is unknown how it survived the AW Calamity\n\n\n\n\\\nStarchaser is split into 6 sectors of equal surface area. Examined in isolation, it is clear from what remains, that each sector once possessed ",
                       "zIndex": 1
                     }
                   ],
@@ -6024,6 +6024,25 @@
                       "w": 741,
                       "h": 1031,
                       "content": "# Companies and Organizations\n\n### SOLGOV: \n#### The governing body of the empire, with the foundation being the technocratic political institution being in control. (Think the USSR or CCP, where it just happens to be that there is only 1 party, and thus the party is the government, but not by title)\n\n\n### SOLINT: \n#### The intelligence apparatus of SOLGOV. They exist to ensure that the foundation stays in power of the Empire.\n\n\n### Doner Arms: \n#### Doner Arms is a major military contractor for the Solar Imperial Directorate\n\n### Ga Trung Systems:\n#### Major military contractor, specializing in energy weapons\n\n\n### Albatross Arms: \n#### Prolific Weapons manufacture, small arms, kinetic weapons, etc",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796865146760-s1797392053532",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797392055378",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 47,
+                      "y": 72,
+                      "w": 727,
+                      "h": 1041,
+                      "content": "# Military Jargon\n\n### SWACS: \n#### Space-Borne Warning and Control System. Ship, usually of cruiser displacement, dedicated to tracking, assessing, and directing engagement of vessels, frame-likes, etc in large scale engagements across entire star systems, or sometimes larger distances. ",
                       "zIndex": 1
                     }
                   ],
