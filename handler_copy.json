@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-17T00:34:22.153Z",
+  "exportedAt": "2026-12-17T06:05:33.822Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -2164,6 +2164,34 @@
                   "format": "a4",
                   "grid": "dots",
                   "cards": [],
+                  "strokes": []
+                }
+              ]
+            },
+            {
+              "id": "page-1797485392193",
+              "title": "Music Notes",
+              "published": false,
+              "format": "a4",
+              "updatedAt": 1797485394106,
+              "slides": [
+                {
+                  "id": "page-1797485392193-s1",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797485408048",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 64,
+                      "y": 64,
+                      "w": 480,
+                      "h": 220,
+                      "content": "# Curtains Rise \n\n\nFirst Repeat: 15 +3/4 -> 22 + 1/2\\\nSecond Repeat Section: 33 -> 57\\\nLarge Repeat: 34 +1/4 -> 87 +1/2\\\n",
+                      "zIndex": 1
+                    }
+                  ],
                   "strokes": []
                 }
               ]
