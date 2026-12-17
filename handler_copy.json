@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-17T06:05:33.822Z",
+  "exportedAt": "2026-12-17T06:24:33.366Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -461,7 +461,7 @@
                       "y": 34,
                       "w": 593,
                       "h": 359,
-                      "content": "# FSV-424 \"Caged Bird\"\n\nShip Type: Science Cruiser\\\nShip Class: Deutoros class science vessel\n\n### Description:\nThe heavily modified FSV Caged Bird, a Deutoros class science cruiser. Equipped for self sustaining long term operations by SOLINT Assets. \n\n\n### Equipment:\n",
+                      "content": "# FSV-424 \"Caged Bird\"\n\nShip Type: Science Cruiser\\\nShip Class: Deutoros class science vessel\n\n### Description:\nThe heavily modified FSV Caged Bird, a Deutoros class science cruiser. Equipped for self sustaining long term operations by SOLINT Assets. \n\n\n### Equipment:\nSolani Automated Surgical Medbay\\\nAgrapol Stellar Comms Array",
                       "zIndex": 3
                     }
                   ],
@@ -2897,10 +2897,10 @@
                       "id": "card-1796805348548-0-0",
                       "type": "markdown",
                       "title": "Notes",
-                      "x": 37,
-                      "y": 74,
-                      "w": 585,
-                      "h": 157,
+                      "x": 35,
+                      "y": 37,
+                      "w": 591,
+                      "h": 192,
                       "content": "# Trauma Team\n### Ace Pilots of the Northern Imperial Periphery \n\nImperial Kill Squad, Two flights of 4.\n\nSquad A: \nZweiHander, Gladius, Saber and Claymore\n\nSquad B:\nMontante, Rapier, Falchion, Cutlass",
                       "zIndex": 1
                     },
@@ -2910,9 +2910,9 @@
                       "title": "Notes",
                       "x": 35,
                       "y": 243,
-                      "w": 639,
-                      "h": 288,
-                      "content": "# Vital Frame Zweihander\n\n### Mid-weight enforcer class frame. Generalist loadout.\n\n### Loadout:\n#### Kinetic Linear Rifle (Standard Foundation Issue) (Albatross Arms)\n#### Doner  \"Soft Lock\" Bazooka\n#### Ga-Trứng Dual \"Phase C\" Plasma repeaters\n#### Standard Issue Dual Beam Sabers\n\n\n### Pilot: Ming-Lu Nguyen\n\n### Rank: 1st Commander\n\n### Pilot Rating: A+ \n\n",
+                      "w": 647,
+                      "h": 478,
+                      "content": "# Vital Frame Zweihander\n\n### Mid-weight enforcer class frame. Generalist loadout.\n\n### Loadout:\n#### Kinetic Linear Rifle (Standard Foundation Issue) (Albatross Arms)\n#### Doner  \"Soft Lock\" Bazooka\n#### Ga-Trứng Dual \"Phase C\" Plasma repeaters\n#### Standard Issue Dual Beam Sabers\n\n\n### Pilot: Ming-Lu Nguyen\n\n### Rank: 1st Commander\n\n### Pilot Rating: A+ \n\nKilled (Junipers Character's Pair Bond)\n",
                       "zIndex": 2
                     },
                     {
@@ -2920,7 +2920,7 @@
                       "type": "markdown",
                       "title": "Notes",
                       "x": 31,
-                      "y": 575,
+                      "y": 765,
                       "w": 699,
                       "h": 301,
                       "content": "# Vital Frame Montante\n\n### Heavy Tetrapod, A2AD Specialist\n\n### Loadout (Make Later)\n\n### Pilot: Titus Livius\n### Rank: 1st Lieutenant \n\n### Pilot Rating: A-\n\n\n#### They are a historian at heart. They enlisted as pilot to pay the bills. and they are pretty good at it. This deployment is a dream come true for them.\n\n",
@@ -3069,7 +3069,19 @@
                   "id": "page-1796850563080-s1",
                   "format": "a4",
                   "grid": "dots",
-                  "cards": [],
+                  "cards": [
+                    {
+                      "id": "card-1797487932621",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 25,
+                      "y": 64,
+                      "w": 750,
+                      "h": 806,
+                      "content": "# Round Table Hopefuls (Pilots to throw at my cadre)\n\n\n### Frame: Akatche Dunlop\n#### Autocrat class frame\n#### Pilot Class: C-\n\n### Frame: ",
+                      "zIndex": 1
+                    }
+                  ],
                   "strokes": []
                 }
               ]
