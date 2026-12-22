@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-17T06:56:28.523Z",
+  "exportedAt": "2026-12-22T07:48:31.879Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -3213,7 +3213,7 @@
                       "y": 64,
                       "w": 670,
                       "h": 1059,
-                      "content": "# Orbital Ring Starchaser:\nStarchaser was a massive orbital ring shipyard built by the Kathargi Star Empire Eons ago. \nIt was then settled by humans some 2000 years ago. \n\nIt is unknown how it survived the AW Calamity\n\n\n\n\\\nStarchaser is split into 6 sectors of equal surface area. Examined in isolation, it is clear from what remains, that each sector once possessed ",
+                      "content": "# Orbital Ring Starchaser:\nStarchaser was a massive orbital ring shipyard built by the Kathargi Star Empire Eons ago. \nIt was then settled by humans some 2000 years ago. \n\nIt is unknown how it survived the AW Calamity\n\n\n\n\\\nStarchaser is split into 6 sectors of equal surface area. Examined in isolation, it is clear from what remains, that each sector once possessed the combined industrial, scientific, and cultural might to rival entire Imperial territories. Massive spires filled with ancient art, libraries with endless knowledge and secrets, millions of square kilometers with now abandoned science labs, and dormant shipyards.\n\\\nStarchaser, while colloquially referred to as a mega-structure, defies that label. Other derelict Mega-structures that the Foundation has encountered across the galaxy simply do not match the scale, nor are they in as good of condition as Starchaser. That last fact is the most bewildering and fantastical, as it is clearly evident that Starchaser is much, much older than other mega-structures. \n",
                       "zIndex": 1
                     }
                   ],
@@ -6147,7 +6147,7 @@
                       "y": 65,
                       "w": 747,
                       "h": 1045,
-                      "content": "# Technologies and Sci-Fi Jargon\n### Kaush-Taylor Void Drive:\n#### A FTL Drive, it works by bending/projecting a tunnel of real-space into void-space. The Collapse of this projection, is a almost assuredly the certain death, or conversion to harpies, of all hands.\n\n### CNS Relay Circuit: \n#### The CNS Relay Circuit is an ancient piece of technology. An ingenious technology, designed and proliferated millennia ago, by a long forgotten stellar empire. It creates a seamless link between any electronic system, and any being with a central nervous system. Such a connection allows the user to transcend the limitations of the electromechanical, and that of their flesh. This connection is not without risk however, as by its nature, nothing can be hidden on either side.\n\n\n### Frame-Likes\n#### Due to the proliferation of the CNS relay circuit, as well as other critical technologies, individually piloted mechs are extremely common. ",
+                      "content": "# Technologies and Sci-Fi Jargon\n### Kaush-Taylor Void Drive:\n#### A FTL Drive, it works by bending/projecting a tunnel of real-space into void-space. The Collapse of this projection, is a almost assuredly the certain death, or conversion to harpies, of all hands.\n\n### CNS Relay Circuit: \n#### The CNS Relay Circuit is an ancient piece of technology. An ingenious technology, designed and proliferated millennia ago, by a long forgotten stellar empire. It creates a seamless link between any electronic system, and any being with a central nervous system. Such a connection allows the user to transcend the limitations of the electromechanical, and that of their flesh. This connection is not without risk however, as by its nature, nothing can be hidden on either side.\n\n\n### Frame-Likes\n#### Due to the proliferation of the CNS relay circuit, as well as other critical technologies, individually piloted mechs are extremely common. \n\n\n### Plasma Ignited Crystalized Hydrogen\n#### Hydrogen forced into solid isotropic crystals using a baumgarte field effect constraint device. PICHs are stable as solids at room temperate, chemically benign, and are extraordinarily dense. \n\n### Hydrogen Solid Solution Combustion \n#### Main fuel and power source for most Frame-Likes across most factions. Power is derived from passing the combusted hydrogen, now in gas form H_2",
                       "zIndex": 1
                     }
                   ],
