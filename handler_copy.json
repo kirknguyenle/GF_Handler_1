@@ -1,7 +1,7 @@
 {
   "courseId": "ENGR101-15week-semester-template",
   "courseTitle": "Operation Gradient Search",
-  "exportedAt": "2026-12-22T07:48:31.879Z",
+  "exportedAt": "2026-12-22T08:03:46.878Z",
   "iframePresets": [
     {
       "id": "preset-me377",
@@ -6124,10 +6124,10 @@
                       "id": "card-1797392055378",
                       "type": "markdown",
                       "title": "Notes",
-                      "x": 47,
-                      "y": 72,
-                      "w": 727,
-                      "h": 1041,
+                      "x": 27,
+                      "y": 73,
+                      "w": 743,
+                      "h": 1040,
                       "content": "# Military Jargon\n\n### SWACS: \n#### Space-Borne Warning and Control System. Ship, usually of cruiser displacement, dedicated to tracking, assessing, and directing engagement of vessels, frame-likes, etc in large scale engagements across entire star systems, or sometimes larger distances. ",
                       "zIndex": 1
                     }
@@ -6147,7 +6147,26 @@
                       "y": 65,
                       "w": 747,
                       "h": 1045,
-                      "content": "# Technologies and Sci-Fi Jargon\n### Kaush-Taylor Void Drive:\n#### A FTL Drive, it works by bending/projecting a tunnel of real-space into void-space. The Collapse of this projection, is a almost assuredly the certain death, or conversion to harpies, of all hands.\n\n### CNS Relay Circuit: \n#### The CNS Relay Circuit is an ancient piece of technology. An ingenious technology, designed and proliferated millennia ago, by a long forgotten stellar empire. It creates a seamless link between any electronic system, and any being with a central nervous system. Such a connection allows the user to transcend the limitations of the electromechanical, and that of their flesh. This connection is not without risk however, as by its nature, nothing can be hidden on either side.\n\n\n### Frame-Likes\n#### Due to the proliferation of the CNS relay circuit, as well as other critical technologies, individually piloted mechs are extremely common. \n\n\n### Plasma Ignited Crystalized Hydrogen\n#### Hydrogen forced into solid isotropic crystals using a baumgarte field effect constraint device. PICHs are stable as solids at room temperate, chemically benign, and are extraordinarily dense. \n\n### Hydrogen Solid Solution Combustion \n#### Main fuel and power source for most Frame-Likes across most factions. Power is derived from passing the combusted hydrogen, now in gas form H_2",
+                      "content": "# Technologies and Sci-Fi Jargon\n### Kaush-Taylor Void Drive:\n#### A FTL Drive, it works by bending/projecting a tunnel of real-space into void-space. The Collapse of this projection, is a almost assuredly the certain death, or conversion to harpies, of all hands.\n\n### CNS Relay Circuit: \n#### The CNS Relay Circuit is an ancient piece of technology. An ingenious technology, designed and proliferated millennia ago, by a long forgotten stellar empire. It creates a seamless link between any electronic system, and any being with a central nervous system. Such a connection allows the user to transcend the limitations of the electromechanical, and that of their flesh. This connection is not without risk however, as by its nature, nothing can be hidden on either side.\n\n\n### Frame-Likes\n#### Due to the proliferation of the CNS relay circuit, as well as other critical technologies, individually piloted mechs are extremely common. \n\n\n### Plasma Ignited Crystalized Hydrogen\n#### Hydrogen forced into solid isotropic crystals using a baumgarte field effect constraint device. PICHs are stable as solids at room temperate, chemically benign, and are extraordinarily dense. \n\n### Hydrogen Solid Solution Combustion \n#### Main fuel and power source for most Frame-Likes across most factions. Power is derived from passing the combusted hydrogen, now in gas form H<sub>2</sub> through a nozzle to accelerate it, and then through a turbine to generate electricity. \nThe exhaust, or in the case of \"VHT\" thrusters, liquefied H<sub>2</sub> is passed around heat exchangers into holding tanks, and then tapped off into thrusters for dodging boosts, or temporary flight. \nDuring dedicated long range maneuvering, larger portions of the PICH crystals may be liquefied into LBCH and burned directly in combustion chambers for sustained, high specific impulse thrust.  \n",
+                      "zIndex": 1
+                    }
+                  ],
+                  "strokes": []
+                },
+                {
+                  "id": "page-1796865146760-s1797926061360",
+                  "format": "a4",
+                  "grid": "dots",
+                  "cards": [
+                    {
+                      "id": "card-1797926068643",
+                      "type": "markdown",
+                      "title": "Notes",
+                      "x": 23,
+                      "y": 67,
+                      "w": 747,
+                      "h": 1053,
+                      "content": "# Actual Science Terms \n#### But plain English definitions <br/>\n<br/>\n<br/>\n\n### Isotropic: \n#### A material that is functionally has the exact same structure in any arbitrary direction. Think, a block of metal vs a cake. \n### Crystal: \n#### A solid material that at an atomic level, has a repeating pattern of atoms arrayed in a 3d structure. \n### Specific Impulse: \n#### Essentially the efficiency/gas mileage of a given rocket motor. (In other words, its basically the amount of push a rocket gives, divided by how quickly it used its fuel) So in this case, bigger number means that you can burn for longer (for a given thrust)\n\n",
                       "zIndex": 1
                     }
                   ],
